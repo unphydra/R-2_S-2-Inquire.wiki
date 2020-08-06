@@ -1,5 +1,3 @@
-# Technical Debt
-
 ### 1.  Make Inquire compatible with other databases
  
 > We have already migrated to knex query builder. we need to connect the postgres/mysql database to make it work on the heroku.
